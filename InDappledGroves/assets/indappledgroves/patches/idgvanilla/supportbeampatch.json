@@ -1,15 +1,13 @@
 [
   {
-     "op": "add",
-     "path": "/attributes/handbook",
-     "value": {
-				"extraSections": [
-					  {
-              "title": "indappledgroves:block-handbooktitle-supportbeam",
-						  "text": "indappledgroves:block-handbooktext-supportbeam"
-					  }
-          ]
-      },
+    "op": "addmerge",
+    "path": "/attributes/handbook/extraSections",
+    "value":  [
+      {
+        "title": "indappledgroves:block-handbooktitle-supportbeam",
+        "text": "indappledgroves:block-handbooktext-supportbeam"
+      }
+    ],
      "file": "game:blocktypes/wood/woodtyped/suppportbeam.json",
      "side": "server"
   }
