@@ -366,3 +366,6 @@ FodyWeavers.xsd
 /.gitignore
 /Launcher/Launcher.csproj
 /InDappledGroves/InDappledGroves.csproj
+
+# go away
+.idea/

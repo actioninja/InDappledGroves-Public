@@ -30,9 +30,9 @@ namespace InDappledGroves.Blocks
 
         public override bool OnBlockInteractStart(IWorldAccessor world, IPlayer byPlayer, BlockSelection blockSel)
         {
-            beworkstation = world.BlockAccessor.GetBlockEntity(byPlayer.CurrentBlockSelection.Position) as IDGBEWorkstation;
+            beworkstation = world.BlockAccessor.GetBlockEntity<IDGBEWorkstation>(blockSel.Position);
             if (beworkstation == null)
-            return base.OnBlockInteractStart(world, byPlayer, byPlayer.Entity.BlockSelection);
+                return base.OnBlockInteractStart(world, byPlayer, blockSel);
             
             return true;
         }
